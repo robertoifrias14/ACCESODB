@@ -1,0 +1,100 @@
+
+body {
+    background: radial-gradient(circle at top, #111, #000 70%);
+    font-family: "Segoe UI", sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #e0e0e0;
+}
+
+.card {
+    background: rgba(20, 20, 20, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    width: 420px;
+    border-radius: 16px;
+    box-shadow: 0 0 25px rgba(0,255,255,0.15);
+    border: 1px solid rgba(0,255,255,0.2);
+}
+
+h2 {
+    text-align: center;
+    color: #00eaff;
+    margin-bottom: 25px;
+    text-shadow: 0 0 8px #00eaff;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #7be4ff;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    font-size: 16px;
+    color: #00eaff;
+    background: #0c0c0c;
+    border: 1px solid #0099aa;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.25s;
+}
+
+input:focus {
+    border-color: #00eaff;
+    box-shadow: 0 0 10px #00eaff;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn {
+    width: 48%;
+    padding: 12px;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: 0.25s;
+}
+
+.btn-insert { background: #00c853; box-shadow: 0 0 10px #00c853; }
+.btn-update { background: #2979ff; box-shadow: 0 0 10px #2979ff; }
+.btn-delete { background: #ff1744; width: 100%; margin-top: 12px; box-shadow: 0 0 10px #ff1744; }
+.btn-search { background: #ff9100; width: 100%; margin-top: 12px; box-shadow: 0 0 10px #ff9100; }
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px currentColor;
+}
+
+#result {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: #00eaff;
+    text-shadow: 0 0 5px #00eaff;
+}
+
+pre#result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #00000088;
+    border-radius: 8px;
+    color: #00eaff;
+    font-size: 14px;
+    white-space: pre-wrap;
+    max-height: 200px;
+    overflow-y: auto;
+}
